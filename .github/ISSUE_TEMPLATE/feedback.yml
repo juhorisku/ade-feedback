@@ -90,6 +90,13 @@ body:
       description: Filled in for you when you start from ADE's window. Leave it as it is.
     validations:
       required: false
+  - type: input
+    id: channel
+    attributes:
+      label: Update channel
+      description: Filled in for you when you start from ADE's window. Leave it as it is; it tells us which version to wait for before we say that a fix is out.
+    validations:
+      required: false
   - type: checkboxes
     id: consent
     attributes:
